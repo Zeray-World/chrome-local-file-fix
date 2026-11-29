@@ -193,12 +193,11 @@ The downside: you can't just double-click the HTML anymore. **Use the flag-based
 ## Project layout
 
 ```
-Chrome放开本地文件限制/
+chrome-local-file-fix/
 ├── 一键修复-双击运行.bat        ← double-click this
 ├── ChromeFileAccess.ps1         ← main logic
-├── 使用说明.md                  ← detailed Chinese notes
-├── README.md                   Chinese README
-├── README.en.md                This file
+├── README.md                    Documentation (English)
+├── LICENSE                      MIT
 └── 备份/                        ← created at runtime, not in the repo
     ├── 快捷方式/                ← original .lnk files from before the change
     └── 注册表/                  ← .reg exports from before the change
